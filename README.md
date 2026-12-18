@@ -242,5 +242,5 @@ Contributions are welcome! Please open an issue or pull request on GitHub.
 ## Links
 
 - [GitHub Repository](https://github.com/lun4by/lunaby-sdk)
-- [Documentation](https://docs.lunaby.tech)
+- [Documentation](https://docs.lun4by.app)
 - [API Reference](https://api.lunie.dev)
